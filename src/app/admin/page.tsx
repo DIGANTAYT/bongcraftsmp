@@ -105,7 +105,7 @@ export default function AdminPage() {
   const [serverIpJava, setServerIpJava] = useState("india-09.powerdown.group");
   const [serverPortJava, setServerPortJava] = useState("25662");
   const [serverIpBedrock, setServerIpBedrock] = useState("india-09.powerdown.group");
-  const [serverPortBedrock, setServerPortBedrock] = useState("30388");
+  const [serverPortBedrock, setServerPortBedrock] = useState("19142");
   const [communityGoalTarget, setCommunityGoalTarget] = useState("10000");
   const [heroTitle, setHeroTitle] = useState("BONGCRAFT");
   const [heroSubtitle, setHeroSubtitle] = useState("Bengal's Ultimate Survival Experience");
@@ -144,7 +144,7 @@ export default function AdminPage() {
         setServerIpJava(config.serverIpJava ?? "play.bongcraftsmp.in");
         setServerPortJava(config.serverPortJava ?? "25565");
         setServerIpBedrock(config.serverIpBedrock ?? "play.bongcraftsmp.in");
-        setServerPortBedrock(config.serverPortBedrock ?? "19132");
+        setServerPortBedrock(config.serverPortBedrock ?? "19142");
         setCommunityGoalTarget(String(config.communityGoalTarget ?? 10000));
         setHeroTitle(config.heroTitle ?? "BONGCRAFT");
         setHeroSubtitle(config.heroSubtitle ?? "Bengal's Ultimate Survival Experience");

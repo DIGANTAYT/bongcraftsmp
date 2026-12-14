@@ -9,7 +9,7 @@ export const HowToJoin: React.FC = () => {
 
   const javaIP = "india-09.powerdown.group:25662";
   const bedrockIP = "india-09.powerdown.group";
-  const bedrockPort = "30388";
+  const bedrockPort = "19142";
 
   const handleCopyJava = () => {
     navigator.clipboard.writeText(javaIP);
@@ -115,12 +115,12 @@ export const HowToJoin: React.FC = () => {
                 Add Server
               </h3>
               <p className="font-inter text-xs text-secondary-text leading-relaxed">
-                Go to <strong className="text-white-text font-medium">Multiplayer</strong> ➔ <strong className="text-white-text font-medium">Add Server</strong>, then paste the server IP address. For Bedrock edition, use port <strong className="text-gold-accent">19132</strong>.
+                Go to <strong className="text-white-text font-medium">Multiplayer</strong> ➔ <strong className="text-white-text font-medium">Add Server</strong>, then paste the server IP address. For Bedrock edition, use port <strong className="text-gold-accent">19142</strong>.
               </p>
             </div>
             <div className="pt-6 flex items-center gap-2 text-secondary-text/80 text-[10px] uppercase font-bold tracking-wider mt-2">
               <Plus className="w-4 h-4 text-gold-accent" />
-              <span>Port: 19132</span>
+              <span>Port: 19142</span>
             </div>
           </div>
 

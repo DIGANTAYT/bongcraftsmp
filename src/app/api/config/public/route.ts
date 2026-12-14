@@ -43,7 +43,7 @@ const defaultPublicConfig = {
   serverIpJava: "india-09.powerdown.group",
   serverPortJava: "25662",
   serverIpBedrock: "india-09.powerdown.group",
-  serverPortBedrock: "30388",
+  serverPortBedrock: "19142",
   communityGoalTarget: 10000,
   heroTitle: "BONGCRAFT",
   heroSubtitle: "Bengal's Ultimate Survival Experience",
